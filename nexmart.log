@@ -1,0 +1,43 @@
+
+> nexmart@ dev C:\Users\Amit\OneDrive\Desktop\cla\nexmart
+> turbo run dev
+
+• turbo 2.9.18
+
+   • Packages in scope: @repo/config, @repo/eslint-config, @repo/types, @repo/typescript-config, @repo/ui, @repo/utils, web
+   • Running dev in 7 packages
+   • Remote caching disabled
+
+web:dev: cache bypass, force executing 727b5460210e701e
+web:dev: 
+web:dev: > web@0.1.0 dev C:\Users\Amit\OneDrive\Desktop\cla\nexmart\apps\web
+web:dev: > next dev --port 3000
+web:dev: 
+web:dev: ▲ Next.js 16.2.0 (Turbopack)
+web:dev: - Local:         http://localhost:3000
+web:dev: - Network:       http://172.24.145.153:3000
+web:dev: ✓ Ready in 1169ms
+web:dev: ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+web:dev: 
+web:dev:  GET / 200 in 824ms (next.js: 318ms, proxy.ts: 93ms, application-code: 413ms)
+web:dev:  GET /products 200 in 480ms (next.js: 57ms, proxy.ts: 7ms, application-code: 416ms)
+web:dev:  GET /login 200 in 141ms (next.js: 49ms, proxy.ts: 5ms, application-code: 87ms)
+web:dev:  GET /cart 200 in 242ms (next.js: 66ms, proxy.ts: 6ms, application-code: 170ms)
+web:dev:  GET / 200 in 184ms (next.js: 9ms, proxy.ts: 11ms, application-code: 163ms)
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev:  GET /products 200 in 87ms (next.js: 10ms, proxy.ts: 12ms, application-code: 65ms)
+web:dev:  GET /cart 200 in 50ms (next.js: 7ms, proxy.ts: 6ms, application-code: 36ms)
+web:dev:  GET / 200 in 47ms (next.js: 6ms, proxy.ts: 5ms, application-code: 36ms)
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev:  GET /login 200 in 60ms (next.js: 9ms, proxy.ts: 8ms, application-code: 44ms)
+web:dev:  GET /register 200 in 108ms (next.js: 63ms, proxy.ts: 5ms, application-code: 41ms)
+web:dev:  GET /login 200 in 60ms (next.js: 8ms, proxy.ts: 8ms, application-code: 45ms)
+web:dev:  GET / 200 in 59ms (next.js: 6ms, proxy.ts: 5ms, application-code: 48ms)
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev:  GET /login 200 in 57ms (next.js: 7ms, proxy.ts: 4ms, application-code: 46ms)
+web:dev:  GET / 200 in 46ms (next.js: 6ms, proxy.ts: 5ms, application-code: 36ms)
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev: [browser] Encountered two children with the same key, `/about`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+web:dev:  GET /register 200 in 51ms (next.js: 5ms, proxy.ts: 5ms, application-code: 41ms)
